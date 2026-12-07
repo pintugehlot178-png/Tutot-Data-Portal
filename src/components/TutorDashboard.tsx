@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import type { TutorWithRelations } from "@/lib/types";
 import { toDdMmYyyy } from "@/lib/dates";
+import { FacultyAnalytics } from "./FacultyAnalytics";
 
 interface HealthStatus {
   ok: boolean;
@@ -239,6 +240,9 @@ export function TutorDashboard() {
           </div>
         </div>
       </div>
+
+      {/* Faculty Analytics (INC / GNC Distribution Tables & Charts) */}
+      {health?.databaseConfigured && <FacultyAnalytics tutors={tutors} />}
 
       {/* Search & Filter Bar */}
       <div className="mb-5 flex flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:flex-row sm:items-center sm:justify-between">

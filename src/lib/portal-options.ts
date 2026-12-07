@@ -43,6 +43,12 @@ export const GOVT_GIA_SFI = [
 ] as const;
 
 export const DESIGNATIONS = [
+  "Principal cum Professor",
+  "Vice Principal cum Professor",
+  "Professor",
+  "Associate Professor",
+  "Assistant Professor",
+  "Nursing Tutor / Clinical Instructor",
   "IC PRINCIPAL",
   "PRINCIPAL",
   "VICE PRINCIPAL",
@@ -96,11 +102,12 @@ export const FACULTIES = [
 ] as const;
 
 export const NURSING_SUBJECTS = [
-  "Medical Surgical Nursing",
-  "Community Health Nursing",
-  "Obstetrics & Gynecological Nursing",
+  "Medical-Surgical Nursing",
   "Child Health (Pediatric) Nursing",
+  "Obstetrics & Gynecological (OBG) Nursing",
+  "Community Health Nursing",
   "Mental Health (Psychiatric) Nursing",
+  "General / Not Applicable (B.Sc./P.B.B.Sc.)",
   "Nursing Foundation",
   "Nursing Education & Management",
   "Anatomy & Physiology",
@@ -112,9 +119,11 @@ export const NURSING_SUBJECTS = [
 ] as const;
 
 export const QUALIFICATIONS = [
-  "Ph.D. Nursing",
+  "Ph.D. in Nursing",
   "M.Sc. Nursing",
   "B.Sc. Nursing",
+  "Post Basic B.Sc. Nursing (P.B.B.Sc.)",
+  "Ph.D. Nursing",
   "P.B.B.Sc. Nursing",
   "GNM",
   "M.Sc. (Medical / Allied)",

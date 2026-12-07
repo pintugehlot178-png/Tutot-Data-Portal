@@ -4,6 +4,7 @@ import * as XLSX from "xlsx";
 import { ensureDatabaseReady } from "@/db";
 import { tutors, tutorExperiences, tutorDocuments } from "@/db/schema";
 import { calculateDuration, calculateTotalExperience, toDdMmYyyy } from "@/lib/dates";
+import { computeFacultyAnalytics } from "@/lib/faculty-analytics";
 
 function csvCell(value: unknown): string {
   const str = String(value ?? "");
@@ -266,9 +267,53 @@ export async function GET(request: Request) {
       cogentData.length ? cogentData : [{ Message: "No tutors found" }]
     );
 
+    const analytics = computeFacultyAnalytics(tutorRows);
+    const analyticsAoA: Array<Array<string | number>> = [
+      ["FACULTY BY DESIGNATION", "", ""],
+      ["Designation", "Count", "% Share"],
+      ...analytics.byDesignation.map((r) => [
+        r.label,
+        r.count,
+        `${r.percentage.toFixed(1)}%`,
+      ]),
+      [
+        "Total Faculty",
+        analytics.totalTutors,
+        analytics.totalTutors > 0 ? "100.0%" : "0.0%",
+      ],
+      [],
+      ["FACULTY BY HIGHEST QUALIFICATION", "", ""],
+      ["Qualification", "Count", "% Share"],
+      ...analytics.byQualification.map((r) => [
+        r.label,
+        r.count,
+        `${r.percentage.toFixed(1)}%`,
+      ]),
+      [
+        "Total Qualified",
+        analytics.totalTutors,
+        analytics.totalTutors > 0 ? "100.0%" : "0.0%",
+      ],
+      [],
+      ["M.SC. NURSING SPECIALTY DISTRIBUTION", "", ""],
+      ["Nursing Specialty", "Count", "% Share"],
+      ...analytics.bySpecialty.map((r) => [
+        r.label,
+        r.count,
+        `${r.percentage.toFixed(1)}%`,
+      ]),
+      [
+        "Total Specialty Count",
+        analytics.totalTutors,
+        analytics.totalTutors > 0 ? "100.0%" : "0.0%",
+      ],
+    ];
+    const wsAnalytics = XLSX.utils.aoa_to_sheet(analyticsAoA);
+
     XLSX.utils.book_append_sheet(wb, wsMaster, "Tutors Master (VNSGU)");
     XLSX.utils.book_append_sheet(wb, wsExp, "Entries & Exits History");
     XLSX.utils.book_append_sheet(wb, wsCogent, "COGENT & GNC Sheet");
+    XLSX.utils.book_append_sheet(wb, wsAnalytics, "Faculty Analytics");
 
     const xlsxBuffer = XLSX.write(wb, { type: "buffer", bookType: "xlsx" }) as Buffer;
 
