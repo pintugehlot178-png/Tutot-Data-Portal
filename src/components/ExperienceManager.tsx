@@ -316,7 +316,7 @@ export function ExperienceManager({
 
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
         <div className="sm:col-span-2">
-          <label className={labelCls}>Institute / Hospital / College Name *</label>
+          <label className={labelCls}>Institute / Hospital / College Name</label>
           <input
             type="text"
             required
@@ -403,7 +403,7 @@ export function ExperienceManager({
           />
         </div>
         <div>
-          <label className={labelCls}>Entry (Joining) Date *</label>
+          <label className={labelCls}>Entry (Joining) Date</label>
           <input
             type="date"
             required

@@ -432,7 +432,7 @@ export function TutorForm({
       >
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <div className="sm:col-span-2 lg:col-span-3">
-            <label className={labelCls}>College / Institute Name *</label>
+            <label className={labelCls}>College / Institute Name</label>
             <input
               type="text"
               value={form.collegeName}
@@ -442,7 +442,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Title / Salutation *</label>
+            <label className={labelCls}>Title / Salutation</label>
             <select
               value={form.title}
               onChange={(e) => setField("title", e.target.value)}
@@ -457,7 +457,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Gender *</label>
+            <label className={labelCls}>Gender</label>
             <div className="flex h-10 items-center gap-4 rounded-xl border border-slate-200 px-3">
               {GENDERS.map((g) => (
                 <label key={g} className="inline-flex items-center gap-1.5 text-sm">
@@ -475,7 +475,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Category *</label>
+            <label className={labelCls}>Category</label>
             <select
               value={form.category}
               onChange={(e) => setField("category", e.target.value)}
@@ -491,7 +491,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>First Name *</label>
+            <label className={labelCls}>First Name</label>
             <input
               type="text"
               required
@@ -514,7 +514,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Last Name *</label>
+            <label className={labelCls}>Last Name</label>
             <input
               type="text"
               required
@@ -526,7 +526,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Date of Birth (DOB) *</label>
+            <label className={labelCls}>Date of Birth (DOB)</label>
             <input
               type="date"
               value={form.dob}
@@ -536,7 +536,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Blood Group *</label>
+            <label className={labelCls}>Blood Group</label>
             <select
               value={form.bloodGroup}
               onChange={(e) => setField("bloodGroup", e.target.value)}
@@ -552,7 +552,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Religion *</label>
+            <label className={labelCls}>Religion</label>
             <select
               value={form.religion}
               onChange={(e) => setField("religion", e.target.value)}
@@ -568,7 +568,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Father&apos;s Name *</label>
+            <label className={labelCls}>Father&apos;s Name</label>
             <input
               type="text"
               value={form.fatherName}
@@ -578,7 +578,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Mother&apos;s Name *</label>
+            <label className={labelCls}>Mother&apos;s Name</label>
             <input
               type="text"
               value={form.motherName}
@@ -588,7 +588,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Marital Status *</label>
+            <label className={labelCls}>Marital Status</label>
             <select
               value={form.maritalStatus}
               onChange={(e) => setField("maritalStatus", e.target.value)}
@@ -641,7 +641,7 @@ export function TutorForm({
             />
           </div>
           <div>
-            <label className={labelCls}>Employee Code *</label>
+            <label className={labelCls}>Employee Code</label>
             <input
               type="text"
               value={form.employeeCode}
@@ -651,7 +651,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Job Type *</label>
+            <label className={labelCls}>Job Type</label>
             <div className="flex h-10 items-center gap-4 rounded-xl border border-slate-200 px-3">
               {JOB_TYPES.map((jt) => (
                 <label key={jt} className="inline-flex items-center gap-1.5 text-sm">
@@ -669,7 +669,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Employee Category *</label>
+            <label className={labelCls}>Employee Category</label>
             <div className="flex h-10 flex-wrap items-center gap-3 rounded-xl border border-slate-200 px-3">
               {EMPLOYEE_CATEGORIES.map((ec) => (
                 <label key={ec} className="inline-flex items-center gap-1.5 text-xs sm:text-sm">
@@ -687,7 +687,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Government / GIA / SFI *</label>
+            <label className={labelCls}>Government / GIA / SFI</label>
             <div className="flex h-10 flex-wrap items-center gap-3 rounded-xl border border-slate-200 px-3">
               {GOVT_GIA_SFI.map((opt) => (
                 <label key={opt} className="inline-flex items-center gap-1.5 text-xs">
@@ -705,7 +705,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Present Designation *</label>
+            <label className={labelCls}>Present Designation</label>
             <input
               type="text"
               list="designations-list"
@@ -722,7 +722,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Class *</label>
+            <label className={labelCls}>Class</label>
             <select
               value={form.employeeClass}
               onChange={(e) => setField("employeeClass", e.target.value)}
@@ -739,7 +739,7 @@ export function TutorForm({
 
           <div>
             <label className={labelCls}>
-              Present Designation Joining Date *
+              Present Designation Joining Date
             </label>
             <input
               type="date"
@@ -752,7 +752,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Appointed Under *</label>
+            <label className={labelCls}>Appointed Under</label>
             <input
               type="text"
               list="appointed-under-list"
@@ -830,7 +830,7 @@ export function TutorForm({
           </h3>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <div>
-              <label className={labelCls}>Joining Date *</label>
+              <label className={labelCls}>Joining Date</label>
               <input
                 type="date"
                 value={form.joiningDate}
@@ -839,7 +839,7 @@ export function TutorForm({
               />
             </div>
             <div>
-              <label className={labelCls}>Probation Period (In Year) *</label>
+              <label className={labelCls}>Probation Period (In Year)</label>
               <input
                 type="text"
                 value={form.probationPeriodYears}
@@ -851,7 +851,7 @@ export function TutorForm({
               />
             </div>
             <div>
-              <label className={labelCls}>Joining Designation *</label>
+              <label className={labelCls}>Joining Designation</label>
               <input
                 type="text"
                 list="designations-list"
@@ -861,7 +861,7 @@ export function TutorForm({
               />
             </div>
             <div>
-              <label className={labelCls}>Probation End Date *</label>
+              <label className={labelCls}>Probation End Date</label>
               <input
                 type="date"
                 value={form.probationEndDate}
@@ -879,7 +879,7 @@ export function TutorForm({
               />
             </div>
             <div>
-              <label className={labelCls}>Superannuation Age *</label>
+              <label className={labelCls}>Superannuation Age</label>
               <select
                 value={form.superannuationAge}
                 onChange={(e) => setField("superannuationAge", e.target.value)}
@@ -932,7 +932,7 @@ export function TutorForm({
       >
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <div>
-            <label className={labelCls}>Mobile No *</label>
+            <label className={labelCls}>Mobile No</label>
             <input
               type="text"
               value={form.mobileNo}
@@ -960,7 +960,7 @@ export function TutorForm({
             />
           </div>
           <div>
-            <label className={labelCls}>Personal Email ID *</label>
+            <label className={labelCls}>Personal Email ID</label>
             <input
               type="email"
               value={form.personalEmail}
@@ -969,7 +969,7 @@ export function TutorForm({
             />
           </div>
           <div>
-            <label className={labelCls}>Official / Portal Email ID *</label>
+            <label className={labelCls}>Official / Portal Email ID</label>
             <input
               type="email"
               value={form.email}
@@ -978,7 +978,7 @@ export function TutorForm({
             />
           </div>
           <div>
-            <label className={labelCls}>User Name *</label>
+            <label className={labelCls}>User Name</label>
             <input
               type="text"
               value={form.userName}
@@ -988,7 +988,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Faculty *</label>
+            <label className={labelCls}>Faculty</label>
             <input
               type="text"
               list="faculties-list"
@@ -1003,7 +1003,7 @@ export function TutorForm({
             </datalist>
           </div>
           <div>
-            <label className={labelCls}>Subject of Appointment *</label>
+            <label className={labelCls}>Subject of Appointment</label>
             <input
               type="text"
               list="subjects-list"
@@ -1018,7 +1018,7 @@ export function TutorForm({
             </datalist>
           </div>
           <div>
-            <label className={labelCls}>Alloted Weekly Work Load *</label>
+            <label className={labelCls}>Alloted Weekly Work Load</label>
             <input
               type="text"
               value={form.allotedWeeklyWorkLoad}
@@ -1031,7 +1031,7 @@ export function TutorForm({
           </div>
 
           <div>
-            <label className={labelCls}>Government Approval No *</label>
+            <label className={labelCls}>Government Approval No</label>
             <input
               type="text"
               value={form.governmentApprovalNo}
@@ -1040,7 +1040,7 @@ export function TutorForm({
             />
           </div>
           <div>
-            <label className={labelCls}>Government Approval Date *</label>
+            <label className={labelCls}>Government Approval Date</label>
             <input
               type="date"
               value={form.governmentApprovalDate}
@@ -1053,7 +1053,7 @@ export function TutorForm({
           <div className="hidden lg:block" />
 
           <div>
-            <label className={labelCls}>University Approval No *</label>
+            <label className={labelCls}>University Approval No</label>
             <input
               type="text"
               value={form.universityApprovalNo}
@@ -1062,7 +1062,7 @@ export function TutorForm({
             />
           </div>
           <div>
-            <label className={labelCls}>University Approval Date *</label>
+            <label className={labelCls}>University Approval Date</label>
             <input
               type="date"
               value={form.universityApprovalDate}
@@ -1156,7 +1156,7 @@ export function TutorForm({
       >
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
           <div>
-            <label className={labelCls}>ICE Name *</label>
+            <label className={labelCls}>ICE Name</label>
             <input
               type="text"
               value={form.iceName}
@@ -1165,7 +1165,7 @@ export function TutorForm({
             />
           </div>
           <div>
-            <label className={labelCls}>ICE Number *</label>
+            <label className={labelCls}>ICE Number</label>
             <input
               type="text"
               value={form.iceNumber}
@@ -1174,7 +1174,7 @@ export function TutorForm({
             />
           </div>
           <div>
-            <label className={labelCls}>ICE Relation *</label>
+            <label className={labelCls}>ICE Relation</label>
             <input
               type="text"
               value={form.iceRelation}
@@ -1219,7 +1219,7 @@ export function TutorForm({
               Current Address
             </h3>
             <div>
-              <label className={labelCls}>Current Address Line 1 *</label>
+              <label className={labelCls}>Current Address Line 1</label>
               <input
                 type="text"
                 value={form.currentAddressLine1}
@@ -1230,7 +1230,7 @@ export function TutorForm({
               />
             </div>
             <div>
-              <label className={labelCls}>Current Address Line 2 *</label>
+              <label className={labelCls}>Current Address Line 2</label>
               <input
                 type="text"
                 value={form.currentAddressLine2}
@@ -1253,7 +1253,7 @@ export function TutorForm({
             </div>
             <div className="grid grid-cols-2 gap-3">
               <div>
-                <label className={labelCls}>Current State *</label>
+                <label className={labelCls}>Current State</label>
                 <input
                   type="text"
                   value={form.currentState}
@@ -1262,7 +1262,7 @@ export function TutorForm({
                 />
               </div>
               <div>
-                <label className={labelCls}>Current District *</label>
+                <label className={labelCls}>Current District</label>
                 <input
                   type="text"
                   value={form.currentDistrict}
@@ -1271,7 +1271,7 @@ export function TutorForm({
                 />
               </div>
               <div>
-                <label className={labelCls}>Current City *</label>
+                <label className={labelCls}>Current City</label>
                 <input
                   type="text"
                   value={form.currentCity}
@@ -1324,7 +1324,7 @@ export function TutorForm({
               </label>
             </div>
             <div>
-              <label className={labelCls}>Permanent Address Line 1 *</label>
+              <label className={labelCls}>Permanent Address Line 1</label>
               <input
                 type="text"
                 disabled={form.sameAsCurrentAddress}
@@ -1340,7 +1340,7 @@ export function TutorForm({
               />
             </div>
             <div>
-              <label className={labelCls}>Permanent Address Line 2 *</label>
+              <label className={labelCls}>Permanent Address Line 2</label>
               <input
                 type="text"
                 disabled={form.sameAsCurrentAddress}
@@ -1469,7 +1469,7 @@ export function TutorForm({
       >
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <div>
-            <label className={labelCls}>PAN No. *</label>
+            <label className={labelCls}>PAN No.</label>
             <input
               type="text"
               value={form.panNo}
@@ -1478,7 +1478,7 @@ export function TutorForm({
             />
           </div>
           <div>
-            <label className={labelCls}>EPIC No. (Voter ID) *</label>
+            <label className={labelCls}>EPIC No. (Voter ID)</label>
             <input
               type="text"
               value={form.epicNo}
@@ -1487,7 +1487,7 @@ export function TutorForm({
             />
           </div>
           <div>
-            <label className={labelCls}>Aadhar Card No. *</label>
+            <label className={labelCls}>Aadhar Card No.</label>
             <input
               type="text"
               value={form.aadharNo}
@@ -1496,7 +1496,7 @@ export function TutorForm({
             />
           </div>
           <div>
-            <label className={labelCls}>Bank AC No. *</label>
+            <label className={labelCls}>Bank AC No.</label>
             <input
               type="text"
               value={form.bankAcNo}
@@ -1505,7 +1505,7 @@ export function TutorForm({
             />
           </div>
           <div>
-            <label className={labelCls}>IFSC Code *</label>
+            <label className={labelCls}>IFSC Code</label>
             <input
               type="text"
               value={form.ifscCode}
@@ -1516,7 +1516,7 @@ export function TutorForm({
             />
           </div>
           <div>
-            <label className={labelCls}>Bank Name *</label>
+            <label className={labelCls}>Bank Name</label>
             <input
               type="text"
               value={form.bankName}
@@ -1525,7 +1525,7 @@ export function TutorForm({
             />
           </div>
           <div>
-            <label className={labelCls}>Bank Branch Name *</label>
+            <label className={labelCls}>Bank Branch Name</label>
             <input
               type="text"
               value={form.bankBranchName}
@@ -1588,7 +1588,7 @@ export function TutorForm({
 
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
                   <div className="sm:col-span-2">
-                    <label className={labelCls}>Institute / Hospital Name *</label>
+                    <label className={labelCls}>Institute / Hospital Name</label>
                     <input
                       type="text"
                       value={exp.instituteName}
@@ -1627,7 +1627,7 @@ export function TutorForm({
                     />
                   </div>
                   <div>
-                    <label className={labelCls}>Entry (Joining) Date *</label>
+                    <label className={labelCls}>Entry (Joining) Date</label>
                     <input
                       type="date"
                       value={exp.entryDate}

@@ -43,7 +43,7 @@ function CopyField({
           } ${mono ? "font-mono" : ""}`}
           title={display || "Not filled"}
         >
-          {display || "—"}
+          {display || "â€”"}
         </div>
       </div>
       {display && (
@@ -100,21 +100,21 @@ export function PortalCopyView({ tutor }: { tutor: TutorWithRelations }) {
     <div className="space-y-5">
       {/* COGENT Quick Copy Card */}
       <CopySection
-        title="COGENT Portal — Staff Basic Detail (affiliation.gujgov.edu.in)"
+        title="COGENT Portal â€” Staff Basic Detail (affiliation.gujgov.edu.in)"
         badge="COGENT"
       >
-        <CopyField label="Salutation *" value={tutor.title} />
-        <CopyField label="First Name *" value={tutor.firstName} />
+        <CopyField label="Salutation" value={tutor.title} />
+        <CopyField label="First Name" value={tutor.firstName} />
         <CopyField label="Middle Name" value={tutor.middleName} />
-        <CopyField label="Last Name *" value={tutor.lastName} />
+        <CopyField label="Last Name" value={tutor.lastName} />
         <CopyField label="Full Name (UPPERCASE)" value={fullUpperName} />
-        <CopyField label="Designation *" value={tutor.presentDesignation} />
+        <CopyField label="Designation" value={tutor.presentDesignation} />
         <CopyField
-          label="Email Address *"
+          label="Email Address"
           value={tutor.email || tutor.personalEmail}
         />
         <CopyField
-          label="Phone No *"
+          label="Phone No"
           value={tutor.mobileNo || tutor.phoneNo}
           mono
         />
@@ -157,27 +157,27 @@ export function PortalCopyView({ tutor }: { tutor: TutorWithRelations }) {
       </CopySection>
 
       {/* VNSGU HRMS Sections */}
-      <CopySection title="VNSGU HRMS — College & Personal Details" badge="VNSGU">
+      <CopySection title="VNSGU HRMS â€” College & Personal Details" badge="VNSGU">
         <div className="sm:col-span-2 lg:col-span-3">
-          <CopyField label="College *" value={tutor.collegeName} />
+          <CopyField label="College" value={tutor.collegeName} />
         </div>
-        <CopyField label="Title *" value={tutor.title} />
+        <CopyField label="Title" value={tutor.title} />
         <CopyField label="Gender" value={tutor.gender} />
-        <CopyField label="First Name *" value={tutor.firstName} />
+        <CopyField label="First Name" value={tutor.firstName} />
         <CopyField label="Middle Name" value={tutor.middleName} />
-        <CopyField label="Last Name *" value={tutor.lastName} />
-        <CopyField label="Category *" value={tutor.category} />
-        <CopyField label="Blood Group *" value={tutor.bloodGroup} />
-        <CopyField label="DOB * (dd/mm/yyyy)" value={toDdMmYyyy(tutor.dob)} mono />
-        <CopyField label="Father's Name *" value={tutor.fatherName} />
-        <CopyField label="Mother's Name *" value={tutor.motherName} />
-        <CopyField label="Marital Status *" value={tutor.maritalStatus} />
+        <CopyField label="Last Name" value={tutor.lastName} />
+        <CopyField label="Category" value={tutor.category} />
+        <CopyField label="Blood Group" value={tutor.bloodGroup} />
+        <CopyField label="DOB (dd/mm/yyyy)" value={toDdMmYyyy(tutor.dob)} mono />
+        <CopyField label="Father's Name" value={tutor.fatherName} />
+        <CopyField label="Mother's Name" value={tutor.motherName} />
+        <CopyField label="Marital Status" value={tutor.maritalStatus} />
         <CopyField label="Spouse Name" value={tutor.spouseName} />
-        <CopyField label="Religion *" value={tutor.religion} />
+        <CopyField label="Religion" value={tutor.religion} />
       </CopySection>
 
       <CopySection
-        title="VNSGU HRMS — Employment, Joining & Retirement/Exit"
+        title="VNSGU HRMS â€” Employment, Joining & Retirement/Exit"
         badge="VNSGU"
       >
         <CopyField label="Service Book Number" value={tutor.serviceBookNumber} mono />
@@ -186,18 +186,18 @@ export function PortalCopyView({ tutor }: { tutor: TutorWithRelations }) {
           value={tutor.applicationFormNumber}
           mono
         />
-        <CopyField label="Employee Code *" value={tutor.employeeCode} mono />
-        <CopyField label="Job Type *" value={tutor.jobType} />
-        <CopyField label="Employee Category *" value={tutor.employeeCategory} />
-        <CopyField label="Government / GIA / SFI *" value={tutor.govtGiaSfi} />
-        <CopyField label="Present Designation *" value={tutor.presentDesignation} />
-        <CopyField label="Class *" value={tutor.employeeClass} />
+        <CopyField label="Employee Code" value={tutor.employeeCode} mono />
+        <CopyField label="Job Type" value={tutor.jobType} />
+        <CopyField label="Employee Category" value={tutor.employeeCategory} />
+        <CopyField label="Government / GIA / SFI" value={tutor.govtGiaSfi} />
+        <CopyField label="Present Designation" value={tutor.presentDesignation} />
+        <CopyField label="Class" value={tutor.employeeClass} />
         <CopyField
-          label="Present Desig. Joining Date *"
+          label="Present Desig. Joining Date"
           value={toDdMmYyyy(tutor.presentDesignationJoiningDate)}
           mono
         />
-        <CopyField label="Appointed Under *" value={tutor.appointedUnder} />
+        <CopyField label="Appointed Under" value={tutor.appointedUnder} />
         <CopyField label="Reporting Officer" value={tutor.reportingOfficer} />
         <CopyField
           label="Appointed Under Category"
@@ -205,14 +205,14 @@ export function PortalCopyView({ tutor }: { tutor: TutorWithRelations }) {
         />
         <CopyField label="Reason for Exit" value={tutor.reasonForExit} />
         <CopyField label="Is Active" value={tutor.isActive} />
-        <CopyField label="Joining Date *" value={toDdMmYyyy(tutor.joiningDate)} mono />
+        <CopyField label="Joining Date" value={toDdMmYyyy(tutor.joiningDate)} mono />
         <CopyField
-          label="Probation Period (In Year) *"
+          label="Probation Period (In Year)"
           value={tutor.probationPeriodYears}
         />
-        <CopyField label="Joining Designation *" value={tutor.joiningDesignation} />
+        <CopyField label="Joining Designation" value={tutor.joiningDesignation} />
         <CopyField
-          label="Probation End Date *"
+          label="Probation End Date"
           value={toDdMmYyyy(tutor.probationEndDate)}
           mono
         />
@@ -222,7 +222,7 @@ export function PortalCopyView({ tutor }: { tutor: TutorWithRelations }) {
           mono
         />
         <CopyField
-          label="Superannuation Age *"
+          label="Superannuation Age"
           value={tutor.superannuationAge}
         />
         <CopyField
@@ -243,78 +243,78 @@ export function PortalCopyView({ tutor }: { tutor: TutorWithRelations }) {
       </CopySection>
 
       <CopySection
-        title="VNSGU HRMS — Contact, Subject & Approval Details"
+        title="VNSGU HRMS â€” Contact, Subject & Approval Details"
         badge="VNSGU"
       >
         <CopyField label="Phone No" value={tutor.phoneNo} mono />
-        <CopyField label="Mobile No *" value={tutor.mobileNo} mono />
+        <CopyField label="Mobile No" value={tutor.mobileNo} mono />
         <CopyField label="Office No" value={tutor.officeNo} mono />
-        <CopyField label="Personal Email ID *" value={tutor.personalEmail} />
-        <CopyField label="Email ID *" value={tutor.email} />
-        <CopyField label="User Name *" value={tutor.userName} mono />
-        <CopyField label="Faculty *" value={tutor.faculty} />
+        <CopyField label="Personal Email ID" value={tutor.personalEmail} />
+        <CopyField label="Email ID" value={tutor.email} />
+        <CopyField label="User Name" value={tutor.userName} mono />
+        <CopyField label="Faculty" value={tutor.faculty} />
         <CopyField
-          label="Subject of Appointment *"
+          label="Subject of Appointment"
           value={tutor.subjectOfAppointment}
         />
         <CopyField
-          label="Alloted Weekly Work Load *"
+          label="Alloted Weekly Work Load"
           value={tutor.allotedWeeklyWorkLoad}
         />
         <CopyField
-          label="Government Approval No *"
+          label="Government Approval No"
           value={tutor.governmentApprovalNo}
           mono
         />
         <CopyField
-          label="Government Approval Date *"
+          label="Government Approval Date"
           value={toDdMmYyyy(tutor.governmentApprovalDate)}
           mono
         />
         <CopyField
-          label="University Approval No *"
+          label="University Approval No"
           value={tutor.universityApprovalNo}
           mono
         />
         <CopyField
-          label="University Approval Date *"
+          label="University Approval Date"
           value={toDdMmYyyy(tutor.universityApprovalDate)}
           mono
         />
       </CopySection>
 
       <CopySection
-        title="VNSGU HRMS — Emergency (ICE), Address & PH"
+        title="VNSGU HRMS â€” Emergency (ICE), Address & PH"
         badge="VNSGU"
       >
-        <CopyField label="ICE Name *" value={tutor.iceName} />
-        <CopyField label="ICE Number *" value={tutor.iceNumber} mono />
-        <CopyField label="ICE Relation *" value={tutor.iceRelation} />
+        <CopyField label="ICE Name" value={tutor.iceName} />
+        <CopyField label="ICE Number" value={tutor.iceNumber} mono />
+        <CopyField label="ICE Relation" value={tutor.iceRelation} />
         <CopyField label="ICE Name 1" value={tutor.iceName1} />
         <CopyField label="ICE Number 1" value={tutor.iceNumber1} mono />
         <CopyField label="ICE Relation 1" value={tutor.iceRelation1} />
         <CopyField
-          label="Current Address Line 1 *"
+          label="Current Address Line 1"
           value={tutor.currentAddressLine1}
         />
         <CopyField
-          label="Current Address Line 2 *"
+          label="Current Address Line 2"
           value={tutor.currentAddressLine2}
         />
         <CopyField
           label="Current Address Line 3"
           value={tutor.currentAddressLine3}
         />
-        <CopyField label="Current State *" value={tutor.currentState} />
-        <CopyField label="Current District *" value={tutor.currentDistrict} />
-        <CopyField label="Current City *" value={tutor.currentCity} />
+        <CopyField label="Current State" value={tutor.currentState} />
+        <CopyField label="Current District" value={tutor.currentDistrict} />
+        <CopyField label="Current City" value={tutor.currentCity} />
         <CopyField label="Current PIN Code" value={tutor.currentPincode} mono />
         <CopyField
-          label="Permanent Address Line 1 *"
+          label="Permanent Address Line 1"
           value={tutor.permanentAddressLine1}
         />
         <CopyField
-          label="Permanent Address Line 2 *"
+          label="Permanent Address Line 2"
           value={tutor.permanentAddressLine2}
         />
         <CopyField
@@ -333,14 +333,14 @@ export function PortalCopyView({ tutor }: { tutor: TutorWithRelations }) {
         <CopyField label="PH Details" value={tutor.phDetails} />
       </CopySection>
 
-      <CopySection title="VNSGU HRMS — Miscellaneous, KYC & Bank" badge="VNSGU">
-        <CopyField label="PAN No. *" value={tutor.panNo} mono />
-        <CopyField label="EPIC No. *" value={tutor.epicNo} mono />
-        <CopyField label="Aadhar Card No. *" value={tutor.aadharNo} mono />
-        <CopyField label="Bank AC No. *" value={tutor.bankAcNo} mono />
-        <CopyField label="IFSC Code *" value={tutor.ifscCode} mono />
-        <CopyField label="Bank Name *" value={tutor.bankName} />
-        <CopyField label="Bank Branch Name *" value={tutor.bankBranchName} />
+      <CopySection title="VNSGU HRMS â€” Miscellaneous, KYC & Bank" badge="VNSGU">
+        <CopyField label="PAN No." value={tutor.panNo} mono />
+        <CopyField label="EPIC No." value={tutor.epicNo} mono />
+        <CopyField label="Aadhar Card No." value={tutor.aadharNo} mono />
+        <CopyField label="Bank AC No." value={tutor.bankAcNo} mono />
+        <CopyField label="IFSC Code" value={tutor.ifscCode} mono />
+        <CopyField label="Bank Name" value={tutor.bankName} />
+        <CopyField label="Bank Branch Name" value={tutor.bankBranchName} />
         <CopyField label="Vehicle No" value={tutor.vehicleNo} mono />
         <div className="sm:col-span-2 lg:col-span-3">
           <CopyField label="Remarks" value={tutor.remarks} />
