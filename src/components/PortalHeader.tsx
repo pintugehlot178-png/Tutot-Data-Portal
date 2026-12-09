@@ -9,6 +9,7 @@ import {
   LogOut,
   Plus,
   LayoutDashboard,
+  SlidersHorizontal,
 } from "lucide-react";
 import { Suspense, useState } from "react";
 
@@ -37,6 +38,17 @@ function HeaderNavLinks() {
       >
         <Plus className="h-4 w-4" />
         Add Tutor
+      </Link>
+      <Link
+        href="/reports"
+        className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition ${
+          pathname === "/reports"
+            ? "bg-indigo-50 text-indigo-700"
+            : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+        }`}
+      >
+        <SlidersHorizontal className="h-4 w-4" />
+        Custom Reports
       </Link>
     </nav>
   );
@@ -98,6 +110,13 @@ export function PortalHeader() {
             <FileText className="h-4 w-4" />
             CSV
           </a>
+          <Link
+            href="/reports"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-1.5 text-xs font-semibold text-indigo-700 transition hover:bg-indigo-100 md:hidden"
+          >
+            <SlidersHorizontal className="h-3.5 w-3.5" />
+            Reports
+          </Link>
           <Link
             href="/tutors/new"
             className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white shadow-sm transition hover:bg-indigo-700 md:hidden"
